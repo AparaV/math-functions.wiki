@@ -1,4 +1,10 @@
 # math-functions
 Welcome to the math-functions wiki!
 
-This wiki is still under construction. So come back later and we will have everything in place!
+## Contents
+
+1. Installation and Usage
+2. Primes
+3. Series and Sequences
+4. Arithmetic
+5. Reporting Bugs and Contributing
